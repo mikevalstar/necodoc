@@ -11,16 +11,16 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
-    "@fontsource-variable/figtree": "^5.3.0",
-    "@fontsource/fragment-mono": "^5.3.0",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/fragment-mono": "^5.3.1",
     "@necodoc/bench": "workspace:*",
     "@phosphor-icons/core": "^2.1.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.4",
-    "sharp": "^0.35.5",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
