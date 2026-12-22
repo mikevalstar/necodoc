@@ -11,7 +11,9 @@ generated: { by: okq/0.9.0, at: 2026-09-25T22:50:04Z }
 
 ## Status
 
-Accepted.
+Accepted. The TypeScript 6 exception for the Astro apps is superseded by
+[ADR 0050](0050-typescript-7-1-with-the-astro-content-mapper-for-the-astro-apps.md):
+they run TypeScript 7.1 with the Astro content mapper.
 
 ## Context
 

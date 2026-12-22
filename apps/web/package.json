@@ -7,7 +7,7 @@
     "dev": "astro dev --port 4321",
     "build": "astro build",
     "preview": "astro preview",
-    "typecheck": "astro check",
+    "typecheck": "astro sync && tsc --noEmit --runExternalCode",
     "astro": "astro"
   },
   "dependencies": {
@@ -23,7 +23,7 @@
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
-    "typescript": "^6.0.3"
+    "@astrojs/ts-content-mapper": "^0.2.1",
+    "typescript": "^7.1.2"
   }
 }
