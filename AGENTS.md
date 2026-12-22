@@ -107,9 +107,10 @@ Agent browsaer and herdr are both installed and available; the developer will al
 - `apps/api/src/db/auth-schema.ts` and `apps/app/src/routeTree.gen.ts` are
   generated. Don't hand-edit them; `routeTree.gen.ts` is committed so
   typecheck works without a build.
-- TypeScript 7 everywhere except `apps/web` (TS 6 for `astro check`). TS 7 has
-  no `baseUrl`, and `types` must be listed per tsconfig
-  ([ADR 0010](docs/adrs/0010-typescript-7.md)).
+- TypeScript 7 everywhere. TS 7 has no `baseUrl`, and `types` must be listed per tsconfig
+  ([ADR 0010](docs/adrs/0010-typescript-7.md)). The Astro apps typecheck `.astro` files with
+  `tsc` through `@astrojs/ts-content-mapper` (TS 7.1+, `--runExternalCode`), not `astro check`
+  ([ADR 0050](docs/adrs/0050-typescript-7-1-with-the-astro-content-mapper-for-the-astro-apps.md)).
 - Biome skips lint in `apps/app/src/components/ui` (vendored shadcn) and the
   unused-code rules in `.astro` files
   ([ADR 0009](docs/adrs/0009-biome-for-linting-and-formatting.md)).

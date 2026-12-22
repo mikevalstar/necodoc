@@ -32,7 +32,8 @@ or it drifts.
 - **[apps/devdocs](../../apps/devdocs)** is an
   [Astro Starlight](https://starlight.astro.build) site (0.42, Astro 7),
   built to static HTML. Same toolchain as `apps/web`: TypeScript 6 for
-  `astro check` ([ADR 0010](0010-typescript-7.md)), Biome. `pnpm dev` serves
+  `astro check` ([ADR 0010](0010-typescript-7.md); now TypeScript 7.1 with the
+  Astro content mapper, [ADR 0050](0050-typescript-7-1-with-the-astro-content-mapper-for-the-astro-apps.md)), Biome. `pnpm dev` serves
   it on port 4322.
 - **Content is Markdown/MDX** under `src/content/docs`: getting started,
   self-hosting, guides. It documents shipped behaviour only; planned pages are
